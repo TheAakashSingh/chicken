@@ -1,0 +1,4 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+ercncte.org	TRUE	/	FALSE	1999999999	PHPSESSID	a944902ada87587daf1c0dbe0a91f77b
+
